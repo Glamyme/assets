@@ -10,7 +10,14 @@
         "system/heads/trixy_face/trixy_face_tone_1.webp", "system/heads/trixy_face/trixy_face_tone_2.webp",
         "system/heads/trixy_face/trixy_face_tone_3.webp", "system/heads/trixy_face/trixy_face_tone_4.webp",
         "system/heads/trixy_face/trixy_face_tone_5.webp"
-      ]
+      ],
+  "versiones_por_tono": {
+  "light_pale_tone_01": "system/heads/trixy_face/trixy_face_tone_1.webp",
+  "light_honey_tone_02": "system/heads/trixy_face/trixy_face_tone_2.webp",
+  "med_cinnamon_tone_03": "system/heads/trixy_face/trixy_face_tone_3.webp",
+  "dark_ebony_tone_04": "system/heads/trixy_face/trixy_face_tone_4.webp",
+  "dark_deep_tone_05": "system/heads/trixy_face/trixy_face_tone_5.webp"
+}
     },
     {
       "id": "elara_face",
@@ -21,7 +28,14 @@
         "system/heads/elara_face/elara_face_tone_1.webp", "system/heads/elara_face/elara_face_tone_2.webp",
         "system/heads/elara_face/elara_face_tone_3.webp", "system/heads/elara_face/elara_face_tone_4.webp",
         "system/heads/elara_face/elara_face_tone_5.webp"
-      ]
+      ],
+   "versiones_por_tono": {
+  "light_pale_tone_01": "system/heads/elara_face/elara_face_tone_1.webp",
+  "light_honey_tone_02": "system/heads/elara_face/elara_face_tone_2.webp",
+  "med_cinnamon_tone_03": "system/heads/elara_face/elara_face_tone_3.webp",
+  "dark_ebony_tone_04": "system/heads/elara_face/elara_face_tone_4.webp",
+  "dark_deep_tone_05": "system/heads/elara_face/elara_face_tone_5.webp"
+}
     },
     {
       "id": "tanya_face",
@@ -33,7 +47,14 @@
         "system/heads/tanya_face/tanya_face_tone_1.webp","system/heads/tanya_face/tanya_face_tone_2.webp",
         "system/heads/tanya_face/tanya_face_tone_3.webp","system/heads/tanya_face/tanya_face_tone_4.webp",
         "system/heads/tanya_face/tanya_face_tone_5.webp"
-      ]
+      ],
+        "versiones_por_tono": {
+  "light_pale_tone_01": "system/heads/tanya_face/tanya_face_tone_1.webp",
+  "light_honey_tone_02": "system/heads/tanya_face/tanya_face_tone_2.webp",
+  "med_cinnamon_tone_03":"system/heads/tanya_face/tanya_face_tone_3.webp",
+  "dark_ebony_tone_04": "system/heads/tanya_face/tanya_face_tone_4.webp",
+  "dark_deep_tone_05": "system/heads/tanya_face/tanya_face_tone_5.webp"
+}
     },
     {
       "id": "lena_face",
@@ -45,7 +66,14 @@
         "system/heads/lena_face/lena_face_tone_1.webp","system/heads/lena_face/lena_face_tone_2.webp",
         "system/heads/lena_face/lena_face_tone_3.webp","system/heads/lena_face/lena_face_tone_4.webp",
         "system/heads/lena_face/lena_face_tone_5.webp"
-      ]
+      ],
+   "versiones_por_tono": {
+  "light_pale_tone_01": "system/heads/lena_face/lena_face_tone_1.webp",
+  "light_honey_tone_02": "system/heads/lena_face/lena_face_tone_2.webp",
+  "med_cinnamon_tone_03": "system/heads/lena_face/lena_face_tone_3.webp",
+  "dark_ebony_tone_04": "system/heads/lena_face/lena_face_tone_4.webp",
+  "dark_deep_tone_05": "system/heads/lena_face/lena_face_tone_5.webp"
+}
     },
     {
       "id": "Mia_face",
@@ -57,7 +85,14 @@
         "system/heads/Mia_face/Mia_face_tone_1.webp","system/heads/Mia_face/Mia_face_tone_2.webp",
         "system/heads/Mia_face/Mia_face_tone_3.webp","system/heads/Mia_face/Mia_face_tone_4.webp",
         "system/heads/Mia_face/Mia_face_tone_5.webp"
-        ]
+        ],
+  "versiones_por_tono": {
+  "light_pale_tone_01": "system/heads/Mia_face/Mia_face_tone_1.webp",
+  "light_honey_tone_02": "system/heads/Mia_face/Mia_face_tone_2.webp",
+  "med_cinnamon_tone_03": "system/heads/Mia_face/Mia_face_tone_3.webp",
+  "dark_ebony_tone_04": "system/heads/Mia_face/Mia_face_tone_4.webp",
+  "dark_deep_tone_05": "system/heads/Mia_face/Mia_face_tone_5.webp"
+}
     },
     {
       "id": "sasha_face",
@@ -69,7 +104,14 @@
         "system/heads/sasha_face/sasha_face_tone_1.webp", "system/heads/sasha_face/sasha_face_tone_2.webp", 
         "system/heads/sasha_face/sasha_face_tone_3.webp", "system/heads/sasha_face/sasha_face_tone_4.webp",
         "system/heads/sasha_face/sasha_face_tone_5.webp"  
-      ]
+      ],
+  "versiones_por_tono": {
+  "light_pale_tone_01": "system/heads/sasha_face/sasha_face_tone_1.webp",
+  "light_honey_tone_02": "system/heads/sasha_face/sasha_face_tone_2.webp",
+  "med_cinnamon_tone_03": "system/heads/sasha_face/sasha_face_tone_3.webp",
+  "dark_ebony_tone_04": "system/heads/sasha_face/sasha_face_tone_4.webp",
+  "dark_deep_tone_05": "system/heads/sasha_face/sasha_face_tone_5.webp"
+}
     },
     {
       "id": "Tony_face",
@@ -80,7 +122,11 @@
       "gender":"man",
       "versiones": [
         "system/heads/man/Tony_face/tony_face_tone_1.webp", "system/heads/man/Tony_face/tony_face_tone_5.webp"
-      ]
+      ],
+  "versiones_por_tono": {
+  "light_pale_tone_01": "system/heads/Tony_face/tony_face_tone_1.webp",
+  "dark_deep_tone_05": "system/heads/Tony_face/tony_face_tone_5.webp"
+}
     }
   ]
 }
