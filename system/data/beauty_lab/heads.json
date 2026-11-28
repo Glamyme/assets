@@ -124,8 +124,8 @@
         "system/heads/man/Tony_face/tony_face_tone_1.webp", "system/heads/man/Tony_face/tony_face_tone_5.webp"
       ],
   "versiones_por_tono": {
-  "light_pale_tone_01": "system/heads/Tony_face/tony_face_tone_1.webp",
-  "dark_deep_tone_05": "system/heads/Tony_face/tony_face_tone_5.webp"
+  "Man_light_pale_tone_01": "system/heads/Tony_face/tony_face_tone_1.webp",
+  "Man_dark_deep_tone_05": "system/heads/Tony_face/tony_face_tone_5.webp"
 }
     }
   ]
