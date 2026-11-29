@@ -46,9 +46,17 @@
     "color": "#e8beac"
   },
   {
+    "id": "Man_med_cinnamon_tone_03",
+    "nombre": "Man med cinnamon tone 03",
+    "imagen_base": "system/bodies/male_bodies/body_male_light_honey.webp",
+    "gender":"man",
+    "tone": 2,
+    "color": "#dfb89f"
+  },
+  {
     "id": "Man_dark_deep_tone_05",
     "nombre": "Male Dark Deep Tone 5",
-    "imagen_base": "system/bodies/male_bodies/body_male_dark_deep.webp",
+    "imagen_base": "system/bodies/male_bodies/body_male_med_cinnamon.webp",
     "gender":"man",
     "tone": 4,
     "color": "#997667"
