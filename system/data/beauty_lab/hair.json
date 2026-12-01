@@ -27,6 +27,14 @@
     "precio": 300,
     "imagen": "system/hair/hair_4.webp",
     "imgback": "system/hair/hair_4_back.webp",
-    "anchor": { "x": 384, "y": 126, "w": 372, "h": 617 }
+    "anchor": { "x": 384, "y": 126, "w": 372, "h": 617 },
+    {
+  "id": "hair_male_1",
+  "nombre": "Parted Waves",
+  "precio": 250,
+  "imagen": "system/hair/hair_man/parted_waves.webp",
+  "anchor": { "x": 457, "y": 140, "w": 236, "h": 223 },
+  "gender": "man"
+}
   }
 ]
