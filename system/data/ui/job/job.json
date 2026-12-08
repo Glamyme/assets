@@ -1,0 +1,67 @@
+{
+  "stores": [
+    {
+      "id": "bennys_burgers",
+      "name": "Benny's Burgers",
+      "banner": "system/ui/job/banners/bennys_burgers.webp",
+      "page": 1,
+      "slot": 1
+    },
+    {
+      "id": "marios_pizza",
+      "name": "mario´s_pizza",
+      "banner": "system/ui/job/banners/marios_pizza.webp",
+      "page": 1,
+      "slot": 2
+    },
+    {
+      "id": "kobe_sushi",
+      "name": "kobe sushi",
+      "banner": "system/ui/job/banners/kobe_sushi.webp",
+      "page": 1,
+      "slot": 3
+    },
+    {
+      "id": "waffle_world",
+      "name": "waffle world",
+      "banner": "system/ui/job/banners/waffle_world.webp",
+      "page": 1,
+      "slot": 4
+    },
+    {
+      "id": "cactus_grill",
+      "name": "cactus grill",
+      "banner": "system/ui/job/banners/cactus_grill.webp",
+      "page": 1,
+      "slot": 5
+    },
+    {
+      "id": "sweet_treats",
+      "name": "sweet treats",
+      "banner": "system/ui/job/banners/sweet_treats.webp",
+      "page": 1,
+      "slot": 6
+    },
+    {
+      "id": "toy_station",
+      "name": "toy station",
+      "banner": "system/ui/job/banners/toy_station.webp",
+      "page": 1,
+      "slot": 7
+    },
+    {
+      "id": "spa_and_scents",
+      "name": "spa and scents",
+      "banner": "system/ui/job/banners/spa_and_scents.webp",
+      "page": 1,
+      "slot": 8
+    },
+    {
+      "id": "style_and_co",
+      "name": "style and co",
+      "banner": "system/ui/job/banners/style_and_co.webp",
+      "page": 1,
+      "slot": 9
+    }
+  ]
+}
