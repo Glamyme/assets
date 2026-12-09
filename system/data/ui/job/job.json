@@ -1,4 +1,22 @@
 {
+    "background": "system/ui/job/background/Image.webp",
+  "rows": [
+    {
+      "page": 1,
+      "row": 1,
+      "image": "system/ui/job/rows/rown_1.webp"
+    },
+    {
+      "page": 1,
+      "row": 2,
+      "image": "system/ui/job/rows/rown_2.webp"
+    },
+    {
+      "page": 1,
+      "row": 3,
+      "image": "system/ui/job/rows/rown_3.webp"
+    }
+  ],
   "stores": [
     {
       "id": "bennys_burgers",
