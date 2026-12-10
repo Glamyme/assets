@@ -30,6 +30,7 @@
       "precio": 5,
       "moneda": "diamond_blue",
       "fame_points": 1
+      "sound": "system/ui/gifts/sounds/effect_Axolotl.mp3"
     },
     {
       "id": "crystal_perfume",
