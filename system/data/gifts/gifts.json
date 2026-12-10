@@ -138,7 +138,8 @@
       "sticker": "system/ui/gifts/Teacup_Kitten.webp",
       "precio": 400,
       "moneda": "diamond_blue",
-      "fame_points": 80
+      "fame_points": 80,
+       "sound": "system/ui/gifts/sounds/effect_teacup_kitten.mp3"
     },
     {
       "id": "vanity_reflection",
