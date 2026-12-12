@@ -23,7 +23,9 @@
       "name": "Benny's Burgers",
       "banner": "system/ui/job/banners/bennys_burgers.webp",
       "page": 1,
-      "slot": 1
+      "slot": 1,
+      "scene": {
+    "background": "system/ui/job/stores/bennys_burgers.webp"
     },
     {
       "id": "marios_pizza",
