@@ -122,7 +122,8 @@
       "sticker": "system/ui/gifts/Sparkling_Boba.webp",
       "precio": 200,
       "moneda": "diamond_blue",
-      "fame_points": 40
+      "fame_points": 40,
+      "sound": "system/ui/gifts/sounds/effect_Sparkling Boba.mp3"
     },
     {
       "id": "starlight_sparkle",
