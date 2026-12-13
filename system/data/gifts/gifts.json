@@ -40,7 +40,8 @@
       "sticker": "system/ui/gifts/Crystal_Perfume.webp",
       "precio": 5,
       "moneda": "diamond_blue",
-      "fame_points": 1
+      "fame_points": 1,
+       "sound": "system/ui/gifts/sounds/effcet_crystal_perfume.mp3"
     },
     {
       "id": "cute_cloud_and_rainbow",
