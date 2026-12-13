@@ -11,7 +11,8 @@
       "sticker": "system/ui/gifts/Celestial_Crescent.webp",
       "precio": 5,
       "moneda": "diamond_blue",
-      "fame_points": 1
+      "fame_points": 1,
+     "sound": "system/ui/gifts/sounds/effect_Celestial_Crescent.mp3"  
     },
     {
       "id": "cool_canine",
