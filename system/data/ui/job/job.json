@@ -64,8 +64,7 @@
       "page": 1,
       "slot": 6,
       "scene": {
-    "background": "system/ui/job/stores/Sweet_Treats.webp",
-    "background_y": 35 }
+    "background": "system/ui/job/stores/Sweet_Treats.webp"}
     },
     {
       "id": "toy_station",
