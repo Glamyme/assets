@@ -47,6 +47,8 @@
       "banner": "system/ui/job/banners/waffle_world.webp",
       "page": 1,
       "slot": 4
+    "background": "system/ui/job/stores/waffle_world.webp"} 
+        
     },
     {
       "id": "cactus_grill",
