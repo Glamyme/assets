@@ -59,7 +59,8 @@
       "sticker": "system/ui/gifts/French_Delights.webp",
       "precio": 30,
       "moneda": "diamond_blue",
-      "fame_points": 6
+      "fame_points": 6,
+      "sound": "system/ui/gifts/sounds/effect_french_Delights.mp3"
     },
     {
       "id": "glimmering_cherries",
