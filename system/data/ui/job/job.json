@@ -81,7 +81,8 @@
       "page": 1,
       "slot": 8,
       "scene": {
-    "background": "system/ui/job/stores/Spa_and_Scents.webp"}
+    "background": "system/ui/job/stores/Spa_and_Scents.webp",
+  "background_y": 75}
     }, 
     {
       "id": "style_and_co",
