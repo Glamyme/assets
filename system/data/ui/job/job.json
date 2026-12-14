@@ -62,7 +62,9 @@
       "name": "sweet treats",
       "banner": "system/ui/job/banners/sweet_treats.webp",
       "page": 1,
-      "slot": 6
+      "slot": 6,
+      "scene": {
+    "background": "ssystem/ui/job/stores/Sweet_Treats.webp"}
     },
     {
       "id": "toy_station",
@@ -76,14 +78,18 @@
       "name": "spa and scents",
       "banner": "system/ui/job/banners/spa_and_scents.webp",
       "page": 1,
-      "slot": 8
-    },
+      "slot": 8,
+      "scene": {
+    "background": "system/ui/job/stores/Spa_and_Scents.webp"}
+    }, 
     {
       "id": "style_and_co",
       "name": "style and co",
       "banner": "system/ui/job/banners/style_and_co.webp",
       "page": 1,
-      "slot": 9
+      "slot": 9,
+      "scene": {
+    "background": "system/ui/job/stores/Style_and_Co.webp"}
     }
   ]
 }
