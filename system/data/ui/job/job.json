@@ -90,7 +90,8 @@
       "page": 1,
       "slot": 9,
       "scene": {
-    "background": "system/ui/job/stores/Style_and_Co.webp"}
+    "background": "system/ui/job/stores/Style_and_Co.webp",
+  "background_y": 100}
     }
   ]
 }
