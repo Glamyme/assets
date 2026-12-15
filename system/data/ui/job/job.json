@@ -79,7 +79,9 @@
       "name": "toy station",
       "banner": "system/ui/job/banners/toy_station.webp",
       "page": 1,
-      "slot": 7
+      "slot": 7,
+      "scene": {
+    "background": "system/ui/job/stores/toy_station.webp"} 
     },
     {
       "id": "spa_and_scents",
