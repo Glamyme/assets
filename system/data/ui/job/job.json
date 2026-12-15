@@ -58,7 +58,9 @@
       "name": "cactus grill",
       "banner": "system/ui/job/banners/cactus_grill.webp",
       "page": 1,
-      "slot": 5
+      "slot": 5,
+      "scene": {
+    "background": "system/ui/job/stores/Cactu_Grill.webp"} 
     },
     {
       "id": "sweet_treats",
