@@ -34,7 +34,7 @@
       "page": 1,
       "slot": 2,
       "scene": {
-      "background": "system/ui/job/stores/Marios_Pizza.webp",
+      "background": "system/ui/job/stores/marios_pizza.webp",
       "background_y": 100}
     },
     {
@@ -60,7 +60,7 @@
       "page": 1,
       "slot": 5,
       "scene": {
-    "background": "system/ui/job/stores/Cactu_Grill.webp"} 
+    "background": "system/ui/job/stores/cactu_grill.webp"} 
     },
     {
       "id": "sweet_treats",
