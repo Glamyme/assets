@@ -44,7 +44,7 @@
       "page": 1,
       "slot": 3,
       "scene": {
-    "background": " system/ui/job/stores/kobe_sushi.webp"}    
+    "background":"system/ui/job/stores/kobe_sushi.webp"}    
     },
     {
       "id": "waffle_world",
@@ -62,7 +62,7 @@
       "page": 1,
       "slot": 5,
       "scene": {
-    "background": "system/ui/job/stores/cactu_grill.webp"} 
+    "background":"system/ui/job/stores/cactus_grill.webp"} 
     },
     {
       "id": "sweet_treats",
