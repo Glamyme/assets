@@ -42,7 +42,9 @@
       "name": "kobe sushi",
       "banner": "system/ui/job/banners/kobe_sushi.webp",
       "page": 1,
-      "slot": 3
+      "slot": 3,
+      "scene": {
+    "background": " system/ui/job/stores/kobe_sushi.webp"}    
     },
     {
       "id": "waffle_world",
