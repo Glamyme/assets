@@ -44,7 +44,8 @@
       "page": 1,
       "slot": 3,
       "scene": {
-    "background":"system/ui/job/stores/kobe_sushi.webp"}    
+      "background":"system/ui/job/stores/kobe_sushi.webp",    
+      "background_y": 100}
     },
     {
       "id": "waffle_world",
