@@ -7,6 +7,9 @@
       "precio": { "amount": 4.99, "currency": "USD" },
       "condicion": "pago_real",
       "periodo": { "inicio": "2026-09-01", "fin": "2026-09-30" },
+      "visual": {
+        "background": "ssystem/Fashion_Vault/First_Crush_Date/background/fcd_background.webp"
+      },
       "look_recompensa": {
         "id": "look_first_crush_date",
         "items": [
