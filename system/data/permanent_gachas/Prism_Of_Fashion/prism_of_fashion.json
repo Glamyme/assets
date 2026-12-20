@@ -135,6 +135,15 @@
           "estrellas": 4,
           "probability": 1.0,
           "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/skirt.webp"
+        },
+         {
+          "id": "exepea_top_03",
+          "name": "Lustre Corset",
+          "cat": "top",
+          "anchor": { "x": 450, "y": 553, "w": 268, "h": 230 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/top.webp"
         }
       ]
     }
