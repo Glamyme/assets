@@ -24,7 +24,31 @@
         "image_path": "system/ui/currencies/diamond_black.webp",
         "type": "ultra-rare",
         "description": "Recurso extremadamente raro y valioso."
-      }
-    ]
-  }
-}
+      },
+      {
+     "id": "opaque_prism",
+     "name": "opaque",
+     "symbol": "OP",
+     "image_path": "system/ui/currencies/opaque_prism.webp",
+     "type": "material",
+     "description": "Zafiro obtenido al reciclar artículos repetidos."
+   },
+   {
+     "id": "sapphire_prism",
+     "name": "sapphire",
+     "symbol": "SA",
+     "image_path": "system/ui/currencies/sapphire_prism.webp",
+     "type": "material",
+     "description": "Esquirla obtenida al reciclar artículos repetidos."
+   },
+   {
+     "id": "stellar_prism",
+     "name": "stellar",
+     "symbol": "ST",
+     "image_path": "system/ui/currencies/stellar_prism.webp",
+     "type": "material",
+     "description": "Zafiro áurea obtenido al reciclar artículos repetidos."
+   }
+       ]
+     }
+   }
