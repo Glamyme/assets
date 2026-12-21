@@ -144,6 +144,16 @@
           "estrellas": 4,
           "probability": 1.0,
           "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/top.webp"
+        },
+        {
+          "id": "exepea_jacket_03",
+          "name": "Wall Street Armour",
+          "cat": "coat",
+          "anchor": { "x": 274, "y": 432, "w": 598, "h": 566 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/jacket.webp"
+          "imgback": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/jacket_imgback.webp"
         }
       ]
     }
