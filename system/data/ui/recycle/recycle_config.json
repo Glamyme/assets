@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "calculo": "por_copia",
+  "rangos_inclusivos": true,
+  "reglas": {
+    "3_o_menos": {
+      "recompensas": [
+        {
+          "moneda": "sapphire_opaque",
+          "min": 44,
+          "max": 49
+        }
+      ]
+    },
+    "4": {
+      "recompensas": [
+        {
+          "moneda": "sapphire_aurea",
+          "min": 27,
+          "max": 37
+        },
+        {
+          "moneda": "sapphire_shard",
+          "min": 37,
+          "max": 37
+        }
+      ]
+    },
+    "5": {
+      "recompensas": [
+        {
+          "moneda": "sapphire_aurea",
+          "min": 109,
+          "max": 138
+        },
+        {
+          "moneda": "sapphire_shard",
+          "min": 114,
+          "max": 114
+        }
+      ]
+    }
+  }
+}
