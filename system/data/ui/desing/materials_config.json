@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "moneda_bono": "coin_gm",
+  "fases": [
+    {
+      "fase": 1,
+      "energia": 6,
+      "bono_monedas": 20
+    },
+    {
+      "fase": 2,
+      "energia": 8,
+      "bono_monedas": 30
+    },
+    {
+      "fase": 3,
+      "energia": 10,
+      "bono_monedas": 40
+    },
+    {
+      "fase": 4,
+      "energia": 12,
+      "bono_monedas": 50
+    }
+  ],
+  "materiales": [
+    {
+      "id": "pensil",
+      "nombre": "pensil",
+      "descripcion": "Material básico para crear prendas.",
+      "fases": [
+        {
+          "fase": 1,
+          "imagen": "system/ui/desing/material/pensil/pensil_1.webp"
+        },
+        {
+          "fase": 2,
+          "imagen": "system/ui/desing/material/pensil/pensil_2.webp"
+        },
+        {
+          "fase": 3,
+          "imagen": "system/ui/desing/material/pensil/pensil_3.webp"
+        },
+        {
+          "fase": 4,
+          "imagen": "system/ui/desing/material/pensil/pensil_4.webp"
+        }
+      ]
+    },
+    {
+      "id": "scissors",
+      "nombre": "scissors",
+      "descripcion": "Material ligero y decorativo.",
+      "fases": [
+        {
+          "fase": 1,
+          "imagen": "system/ui/desing/material/scissors/scissors_1.webp"
+        },
+        {
+          "fase": 2,
+          "imagen": "system/ui/desing/material/scissors/scissors_2.webp"
+        },
+        {
+          "fase": 3,
+          "imagen": "system/ui/desing/material/scissors/scissors_3.webp"
+        },
+        {
+          "fase": 4,
+          "imagen": "system/ui/desing/material/scissors/scissors_4.webp"
+        }
+      ]
+    },
+    {
+      "id": "needle",
+      "nombre": "needle",
+      "descripcion": "Material brillante para adornos.",
+      "fases": [
+        {
+          "fase": 1,
+          "imagen": "system/ui/desing/material/needle/needle_1.webp"
+        },
+        {
+          "fase": 2,
+          "imagen": "system/ui/desing/material/needle/needle_2.webp"
+        },
+        {
+          "fase": 3,
+          "imagen": "system/ui/desing/material/needle/needle_3.webp"
+        },
+        {
+          "fase": 4,
+          "imagen": "ssystem/ui/desing/material/needle/needle_4.webp"
+        }
+      ]
+    },
+    {
+      "id": "buttons",
+      "nombre": "buttons",
+      "descripcion": "Material resistente para piezas especiales.",
+      "fases": [
+        {
+          "fase": 1,
+          "imagen": "system/ui/desing/material/buttons/buttons_1.webp"
+        },
+        {
+          "fase": 2,
+          "imagen": "system/ui/desing/material/buttons/buttons_2.webpp"
+        },
+        {
+          "fase": 3,
+          "imagen": "system/ui/desing/material/buttons/buttons_3.webp"
+        },
+        {
+          "fase": 4,
+          "imagen": "system/ui/desing/material/buttons/buttons_4.webp"
+        }
+      ]
+    }
+  ]
+}
