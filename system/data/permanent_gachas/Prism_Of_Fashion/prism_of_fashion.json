@@ -163,6 +163,33 @@
           "estrellas": 4,
           "probability": 1.0,
           "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/bag.webp"
+        },
+        {
+          "id": "exepea_necklace_03",
+          "name": "Boardroom Halo",
+          "cat": "accessory",
+          "anchor": { "x": 515, "y": 421, "w": 154, "h": 137 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/necklace.webp"
+        },
+        {
+          "id": "exepea_glasses_03",
+          "name": "Power Glance",
+          "cat": "hook",
+          "anchor":{ "x": 507, "y": 273, "w": 156, "h": 66 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/glasses.webp"
+        },
+        {
+          "id": "exepea_bracelet_03",
+          "name": "Golden Clause",
+          "cat": "accessory",
+          "anchor":{ "x": 748, "y": 945, "w": 58, "h": 44 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/bracelets.webp"
         }
       ]
     }
