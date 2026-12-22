@@ -154,6 +154,15 @@
           "probability": 1.0,
           "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/jacket.webp",
           "imgback": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/jacket_imgback.webp"
+        },
+         {
+          "id": "exepea_bag_03",
+          "name": "Corner Office Carry",
+          "cat": "bag",
+          "anchor": { "x": 741, "y": 1083, "w": 173, "h": 325 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/bag.webp"
         }
       ]
     }
