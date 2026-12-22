@@ -199,6 +199,22 @@
           "estrellas": 4,
           "probability": 1.0,
           "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/hair.webp"
+           }
+        ]
+           "set_id": "voltage_street_5",
+      "set_name": "Set 5:Voltage Street",
+      "status": "active",
+      "clothes": [
+        {
+          "id": "voltst_pant_01",
+          "name": "Gritty Street Cargo",
+          "cat": "bottom",
+          "anchor": { "x": 393, "y": 823, "w": 555, "h": 889 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/Voltage_Street_look_5/pants.webp"
+        }     
+      ]
         }
       ]
     }
