@@ -201,6 +201,8 @@
           "img": "system/permanent_gachas/Prism_Of_Fashion/executive_pearl_look_3/hair.webp"
            }
         ]
+      },
+    {
            "set_id": "voltage_street_5",
       "set_name": "Set 5:Voltage Street",
       "status": "active",
@@ -215,7 +217,7 @@
           "img": "system/permanent_gachas/Prism_Of_Fashion/Voltage_Street_look_5/pants.webp"
         }     
       ]
-        }
-      ]
-    }
+     }
+   ]
+  }
  
