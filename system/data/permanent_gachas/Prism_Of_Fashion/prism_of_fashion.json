@@ -233,7 +233,16 @@
           "estrellas": 4,
           "probability": 1.0,
           "img": "system/permanent_gachas/Prism_Of_Fashion/Voltage_Street_look_5/snakes.webp"
-        }    
+        },
+        {
+          "id": "voltst_jacket_01",
+          "name": "9High-Voltage Puffer",
+          "cat": "coat",
+          "anchor": { "x": 252, "y": 401, "w": 641, "h": 1174 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/Voltage_Street_look_5/jacket.webp"
+        }   
       ]
      }
    ]
