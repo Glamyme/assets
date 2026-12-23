@@ -215,7 +215,25 @@
           "estrellas": 4,
           "probability": 1.0,
           "img": "system/permanent_gachas/Prism_Of_Fashion/Voltage_Street_look_5/pants.webp"
-        }     
+        },   
+        {
+          "id": "voltst_top_01",
+          "name": "Midnight Voltage",
+          "cat": "top",
+          "anchor": { "x": 457, "y": 435, "w": 258, "h": 315 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/Voltage_Street_look_5/top.webp"
+        },
+        {
+          "id": "voltst_shoes_01",
+          "name": "99 Turf Kicks",
+          "cat": "shoes",
+          "anchor": { "x": 478, "y": 1677, "w": 547, "h": 252 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/Voltage_Street_look_5/pants.webp"
+        }    
       ]
      }
    ]
