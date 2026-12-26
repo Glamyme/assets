@@ -242,6 +242,8 @@
           "estrellas": 4,
           "probability": 1.0,
           "img": "system/permanent_gachas/Prism_Of_Fashion/Voltage_Street_look_5/jacket.webp"
+          }
+         ]
         },   
          {
            "set_id": "ivory_breeze_06",
@@ -255,8 +257,7 @@
           "anchor": { "x": 412, "y": 792, "w": 295, "h": 244 },
           "estrellas": 4,
           "probability": 1.0,
-          "img": "system/permanent_gachas/Prism_Of_Fashion/ivory_breeze_look_6/botton.webp" }
-         ]
+          "img": "system/permanent_gachas/Prism_Of_Fashion/ivory_breeze_look_6/botton.webp" 
         },   
         {
           "id": "sculpted_alabaster_02",
