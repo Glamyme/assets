@@ -113,7 +113,7 @@
     {
       "id": "style_and_co",
       "name": "style and co",
-      "action_profile": "retail_premiun"
+      "action_profile": "retail_premium",
       "unlock_level": 15,
       "banner": "system/ui/job/banners/style_and_co.webp",
       "page": 1,
