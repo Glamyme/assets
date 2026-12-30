@@ -1,0 +1,65 @@
+{
+  "profiles": {
+    "kitchen": ["cashier", "cook", "manager_15"],
+    "service": ["greeter", "server", "manager_15"],
+    "retail": ["cashier", "sales_person", "manager_15"],
+    "retail_premium": ["cashier", "sales_person", "manager_45"]
+  },
+  "actions": {
+    "cashier": {
+      "label": "Cashier",
+      "energy": 5,
+      "reward": { "currency": "coin_gm", "amount": 10, "max_total": 500 }
+    },
+    "cook": {
+      "label": "Cook",
+      "energy": 5,
+      "reward": { "currency": "coin_gm", "amount": 10, "max_total": 500 }
+    },
+    "greeter": {
+      "label": "Greeter",
+      "energy": 5,
+      "reward": { "currency": "coin_gm", "amount": 10, "max_total": 500 }
+    },
+    "server": {
+      "label": "Server",
+      "energy": 5,
+      "reward": { "currency": "coin_gm", "amount": 10, "max_total": 500 }
+    },
+    "sales_person": {
+      "label": "Sales Person",
+      "energy": 5,
+      "reward": { "currency": "coin_gm", "amount": 10, "max_total": 500 }
+    },
+    "manager_15": {
+      "label": "Manager",
+      "energy": 5,
+      "reward": {
+        "currency": "diamond_blue",
+        "amount": 1,
+        "daily_limit": 5,
+        "max_total": 15
+      },
+      "fallback_reward": {
+        "currency": "coin_gm",
+        "amount": 10,
+        "max_total": 500
+      }
+    },
+    "manager_45": {
+      "label": "Manager",
+      "energy": 5,
+      "reward": {
+        "currency": "diamond_blue",
+        "amount": 1,
+        "daily_limit": 5,
+        "max_total": 45
+      },
+      "fallback_reward": {
+        "currency": "coin_gm",
+        "amount": 10,
+        "max_total": 500
+      }
+    }
+  }
+}
