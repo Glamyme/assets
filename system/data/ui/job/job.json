@@ -22,6 +22,7 @@
       "id": "bennys_burgers",
       "name": "Benny's Burgers",
       "action_profile": "kitchen", 
+      "unlock_level": 1,
       "banner": "system/ui/job/banners/bennys_burgers.webp",
       "page": 1,
       "slot": 1,
@@ -32,6 +33,7 @@
       "id": "marios_pizza",
       "name": "mario´s_pizza",
       "action_profile": "kitchen",
+      "unlock_level": 1,
       "banner": "system/ui/job/banners/marios_pizza.webp",
       "page": 1,
       "slot": 2,
@@ -43,6 +45,7 @@
       "id": "kobe_sushi",
       "name": "kobe sushi",
       "action_profile": "kitchen",
+      "unlock_level": 1,
       "banner": "system/ui/job/banners/kobe_sushi.webp",
       "page": 1,
       "slot": 3,
@@ -53,7 +56,8 @@
     {
       "id": "waffle_world",
       "name": "waffle world",
-      "action_profile": "service"
+      "action_profile": "service",
+      "unlock_level": 5,
       "banner": "system/ui/job/banners/waffle_world.webp",
       "page": 1,
       "slot": 4,
@@ -63,7 +67,8 @@
     {
       "id": "cactus_grill",
       "name": "cactus grill",
-      "action_profile": "service"
+      "action_profile": "service",
+      "unlock_level": 8,
       "banner": "system/ui/job/banners/cactus_grill.webp",
       "page": 1,
       "slot": 5,
@@ -73,7 +78,8 @@
     {
       "id": "sweet_treats",
       "name": "sweet treats",
-      "action_profile": "service"
+      "action_profile": "service",
+      "unlock_level": 10,
       "banner": "system/ui/job/banners/sweet_treats.webp",
       "page": 1,
       "slot": 6,
@@ -84,7 +90,8 @@
     {
       "id": "toy_station",
       "name": "toy station",
-      "action_profile": "retail"
+      "action_profile": "retail",
+      "unlock_level": 12,
       "banner": "system/ui/job/banners/toy_station.webp",
       "page": 1,
       "slot": 7,
@@ -94,7 +101,8 @@
     {
       "id": "spa_and_scents",
       "name": "spa and scents",
-      "action_profile": "retail"
+      "action_profile": "retail",
+      "unlock_level": 14,
       "banner": "system/ui/job/banners/spa_and_scents.webp",
       "page": 1,
       "slot": 8,
@@ -105,7 +113,8 @@
     {
       "id": "style_and_co",
       "name": "style and co",
-      "action_profile": "retail"
+      "action_profile": "retail_premiun"
+      "unlock_level": 15,
       "banner": "system/ui/job/banners/style_and_co.webp",
       "page": 1,
       "slot": 9,
