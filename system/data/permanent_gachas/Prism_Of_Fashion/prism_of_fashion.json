@@ -269,6 +269,31 @@
           "img": "system/permanent_gachas/Prism_Of_Fashion/ivory_breeze_look_6/top.webp"
         }  
       ]
+     },
+     {
+           "set_id": "crimson_reef_07",
+      "set_name": "Set 7:Crimson_Reef",
+      "status": "active",
+      "clothes": [
+        {
+          "id": "criree_bottom_01",  
+          "name": "Coral Crest",
+          "cat": "bottom",
+          "anchor": { "x": 393, "y": 812, "w": 328, "h": 223 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/crimson_reef_look_7/bottom.webp" 
+        },   
+        {
+          "id": "criree_top_01",
+          "name": "Gilded Shell Clasp",
+          "cat": "top",
+          "anchor": { "x": 455, "y": 427, "w": 260, "h": 346 },
+          "estrellas": 4,
+          "probability": 1.0,
+          "img": "system/permanent_gachas/Prism_Of_Fashion/crimson_reef_look_7/top.webp"
+        }
+      ]
      }
    ]
   }
